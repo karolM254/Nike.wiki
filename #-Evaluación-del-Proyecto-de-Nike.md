@@ -3,6 +3,7 @@
 |------------------------|--------------------|-------------------|------------------------|
 |Juan Sebastián Duque López|Aprender muchas cosas y la sana convivencia del grupo back-end| A veces la falta de compromiso| La responsabilidad |
 |Johan Sebastian Mina Lopez|Gracias a este proyecto he adquirido un sin fin de conocimientos en el back| El compromiso,responsabilidad y la puntualidad en la entrega de lo acordado con antelación de algunos integrantes| La responsabilidad, el compromiso,la comunicacion y la puntualidad |
+|Juan David Villamil Rojas|El conocimiento aprendido en el proceso| La comunicación entre los equipos| La sinceridad al momento de comunicar las cosas y ser imparcial al momento de llamar la atención|
 |       v                 |                    |                   |                        |
 |        v                |                    |                   |                        |
 |        v                |                    |                   |                        |
