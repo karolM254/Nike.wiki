@@ -8,7 +8,7 @@
 |        v                |                    |                   |                        |
 |                        |                    |                   |                        |
 |                        |                    |                   |                        |
-|                        |                    |                   |                        |
+|Juan Esteban Soto Cardona | el aprendizaje en el trabajo | aveces entre equipos desacuerdos | La comunicacion |
 |                        |                    |                   |                        |
 |                        |                    |                   |                        |
 |                        |                    |                   |                        |
