@@ -5,10 +5,6 @@
 |Johan Sebastián Mina López| Gracias a este proyecto he adquirido un sin fin de conocimientos en el back| El compromiso, responsabilidad y la puntualidad en la entrega de lo acordado con antelación de algunos integrantes.| La responsabilidad, el compromiso, la comunicación y la puntualidad. |
 |Juan David Villamil Rojas| El conocimiento aprendido en el proceso| La comunicación entre los equipos| La sinceridad al momento de comunicar las cosas y ser imparcial al momento de llamar la atención.|
 |Carlos Eduardo Arias Urrego| Trabajar en equipo y conocimiento técnico aprendido.| El corto tiempo | El conocimiento de tecnologías avanzadas |
-|        v                |                    |                   |                        |
-|        v                |                    |                   |                        |
-|                        |                    |                   |                        |
-|                        |                    |                   |                        |
 |Juan Esteban Soto Cardona | el aprendizaje en el trabajo | a veces entre equipos desacuerdos | La comunicación |
 |                        |                    |                   |                        |
 |Edwin Andrés Rangel     | tuve mas conocimiento      | algunos desacuerdos y  falta compromiso|   La puntualidad                      |
