@@ -17,7 +17,5 @@
 
 |Maria Alejandra Trejos B |satisfacción de un proceso y un logro ya que creo que era una de las personas que no tenia tanto conocimiento y ahora lo tengo el aprender es el vivir diariamente, el compromiso y responsabilidad, dejar los miedos porque si los otros pueden ya también lo hice ante todo la experiencia ,el trasnocho ,pero son desafíos únicos que después se vuelven en logros y felicidad .                   | Demasiada falta de compromiso , la comunicación .                     |el leer bien y la comunicación porque a veces del estrés y que no diera algo de verdad es frustrante muchísimo .ya que siempre habían errores, o mira cambia esto y quítalo y ya uno teniendo un código hecho. Uno es  humano da enojo saber que no da y tienes errores pero pues son cosas por mejorar y aceptar y ante todo soltar el miedo de aprender nuevas cosas  .
 |               v         |                    |                   |                        |
-
-|             >             |        >       |            >        |      >               |
 |               v         |                    |                   |                        |
 |                        |                    |                   |                        |
