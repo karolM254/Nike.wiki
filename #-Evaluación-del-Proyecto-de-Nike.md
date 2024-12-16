@@ -12,7 +12,7 @@
 |                        |                    |                   |                        |
 |Edwin Andres Rangel     | tuve mas conocimiento      | algunos desacuerdos y  falta compromiso|   La puntualidad                      |
 |                        |                    |                   |                        |
-|                        |                    |                   |                        |
+|Kevin Leandro Muñoz Duque| Gracias a este proyecto se adquirió mucho conocimiento y se aprendió mucho en el transcurso del proyecto| Hubieron muchos problemas de comunicación, falta de compromiso lo cual retrasaba el proyecto, desacuerdos, y falta de puntualidad| Hay que mejorar la puntualidad, ser mas cumplidos con lo que se pide, mejorar la mentalidad como personas, y centrarse mas en la comunicación del equipo|
 |                        |                    |                   |                        |
 |                        |                    |                   |                        |
 |                        |                    |                   |                        |
