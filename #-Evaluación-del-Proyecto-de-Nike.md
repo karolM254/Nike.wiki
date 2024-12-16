@@ -10,7 +10,7 @@
 |                        |                    |                   |                        |
 |Juan Esteban Soto Cardona | el aprendizaje en el trabajo | aveces entre equipos desacuerdos | La comunicacion |
 |                        |                    |                   |                        |
-|Edwin Andres Rangel     | tener mas conocimiento        | desacuerdos y compromiso|   La puntualidad                      |
+|Edwin Andres Rangel     | tuve mas conocimiento      | algunos desacuerdos y  falta compromiso|   La puntualidad                      |
 |                        |                    |                   |                        |
 |                        |                    |                   |                        |
 |                        |                    |                   |                        |
