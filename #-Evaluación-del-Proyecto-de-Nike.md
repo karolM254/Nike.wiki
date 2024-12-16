@@ -12,7 +12,7 @@
 |Kevin Leandro Muñoz Duque| Gracias a este proyecto se adquirió mucho conocimiento y se aprendió mucho en el transcurso del proyecto| Hubieron muchos problemas de comunicación, falta de compromiso lo cual retrasaba el proyecto, desacuerdos, y falta de puntualidad| Hay que mejorar la puntualidad, ser mas cumplidos con lo que se pide, mejorar la mentalidad como personas, y centrarse mas en la comunicación del equipo|
 |                     v   |                    |                   |                        |
 |                     v   |                    |                   |                        |
-|Luis Carlos Hernandez Henao| trabajamos en equipo, adquirimos conocimiento sobre cómo es trabajar en un proyecto 'real' y disfruté mucho la experiencia.| Hubieron muchos problemas de comunicación, falta de compromiso lo cual retrasaba el proyecto, desacuerdos, y falta de puntualidad| Hay que mejorar la puntualidad, ser mas cumplidos con lo que se pide, mejorar la mentalidad como personas, y centrarse mas en la comunicación del equipo|
+|Luis Carlos Hernandez Henao| trabajamos en equipo, adquirimos conocimiento sobre cómo es trabajar en un proyecto 'real' y disfruté mucho la experiencia.| la falta de comunicación, los desacuerdos y la falta de compromiso durante el desarrollo del proyecto.| Por mejorar, sería importante aprender a aceptar y seguir adelante, fortalecer la comunicación y trabajar significativamente en la puntualidad.|
 |                     v   |                    |                   |                        |
 
 
