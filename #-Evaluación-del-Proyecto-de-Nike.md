@@ -12,6 +12,9 @@
 |Kevin Leandro Muñoz Duque| Gracias a este proyecto se adquirió mucho conocimiento y se aprendió mucho en el transcurso del proyecto| Hubieron muchos problemas de comunicación, falta de compromiso lo cual retrasaba el proyecto, desacuerdos, y falta de puntualidad| Hay que mejorar la puntualidad, ser mas cumplidos con lo que se pide, mejorar la mentalidad como personas, y centrarse mas en la comunicación del equipo|
 |                     v   |                    |                   |                        |
 
+| Luis Carlos Hernandez Henao|   Trabajamos en equipo, adquirimos conocimiento sobre cómo es trabajar en un proyecto 'real' y disfruté mucho la experiencia.                 |  La falta de comunicación, los desacuerdos y la falta de compromiso durante el desarrollo del proyecto.
+                 |       Por mejorar, sería importante aprender a aceptar y seguir adelante, fortalecer la comunicación y trabajar significativamente en la puntualidad.                                |
+
 |Maria Alejandra Trejos B |satisfacción de un proceso y un logro ya que creo que era una de las personas que no tenia tanto conocimiento y ahora lo tengo el aprender es el vivir diariamente, el compromiso y responsabilidad, dejar los miedos porque si los otros pueden ya también lo hice ante todo la experiencia ,el trasnocho ,pero son desafíos únicos que después se vuelven en logros y felicidad .                   | Demasiada falta de compromiso , la comunicación .                     |el leer bien y la comunicación porque a veces del estrés y que no diera algo de verdad es frustrante muchísimo .ya que siempre habían errores, o mira cambia esto y quítalo y ya uno teniendo un código hecho. Uno es  humano da enojo saber que no da y tienes errores pero pues son cosas por mejorar y aceptar y ante todo soltar el miedo de aprender nuevas cosas  .
 |               v         |                    |                   |                        |
 
