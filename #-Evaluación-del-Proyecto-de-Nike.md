@@ -6,14 +6,14 @@
 |Juan David Villamil Rojas| El conocimiento aprendido en el proceso| La comunicación entre los equipos| La sinceridad al momento de comunicar las cosas y ser imparcial al momento de llamar la atención.|
 |Carlos Eduardo Arias Urrego| Trabajar en equipo y conocimiento técnico aprendido.| El corto tiempo | El conocimiento de tecnologías avanzadas |
 |Juan Esteban Soto Cardona | el aprendizaje en el trabajo | a veces entre equipos desacuerdos | La comunicación |
-|                        |                    |                   |                        |
+|                     v   |                    |                   |                        |
 |Edwin Andrés Rangel     | tuve mas conocimiento      | algunos desacuerdos y  falta compromiso|   La puntualidad                      |
-|                        |                    |                   |                        |
+|                     v   |                    |                   |                        |
 |Kevin Leandro Muñoz Duque| Gracias a este proyecto se adquirió mucho conocimiento y se aprendió mucho en el transcurso del proyecto| Hubieron muchos problemas de comunicación, falta de compromiso lo cual retrasaba el proyecto, desacuerdos, y falta de puntualidad| Hay que mejorar la puntualidad, ser mas cumplidos con lo que se pide, mejorar la mentalidad como personas, y centrarse mas en la comunicación del equipo|
-|                        |                    |                   |                        |
-|                        |                    |                   |                        |
-|                        |                    |                   |                        |
-|                        |                    |                   |                        |
-|                        |                    |                   |                        |
-|                        |                    |                   |                        |
+|               v         |                    |                   |                        |
+|               v         |                    |                   |                        |
+|               v         |                    |                   |                        |
+|               v         |                    |                   |                        |
+|               v         |                    |                   |                        |
+|               v         |                    |                   |                        |
 |                        |                    |                   |                        |
