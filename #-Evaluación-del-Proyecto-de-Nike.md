@@ -16,3 +16,4 @@
 |Laura Catalina Rubio     |Con el proyecto nos pudimos acercar un poco a la realidad de un programador|Muchas cosas, el poco compromiso y conocimiento del equipo y la falta de comunicación en general   | Como grupo debemos mejorar la comunicación, la responsabilidad y el respeto           |
 | Gabriela López Castaño     | Los aprendizajes nuevos que me quedaron a lo largo del proyecto   | La falta de tiempo y comunicación  |La comunicación   |
 |                     v   |                    |                   |                        |
+|                     v   |                    |                   |                        |
