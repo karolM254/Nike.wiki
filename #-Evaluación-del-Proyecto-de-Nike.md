@@ -16,4 +16,4 @@
 |Laura Catalina Rubio     |Con el proyecto nos pudimos acercar un poco a la realidad de un programador|Muchas cosas, el poco compromiso y conocimiento del equipo y la falta de comunicación en general   | Como grupo debemos mejorar la comunicación, la responsabilidad y el respeto           |
 | Gabriela López Castaño     | Los aprendizajes nuevos que me quedaron a lo largo del proyecto   | La falta de tiempo y comunicación  |La comunicación   |
 | Sebastián Montoya Cardona | Lo rápido que se puede aprender algo nuevo | La mala comunicación y el orden entre los equipos | La completa honestidad en la comunicación entre personas y equipos                        |
-|Karol Andrea Montoya Rendón|                    |                   |                        |
+|Karol Andrea Montoya Rendón| A lo largo del proyecto adquirí mucho conocimiento y reforcé todo lo aprendido durante este año, para mí fue una experiencia muy retadora ya que era algo nuevo para mí            |                   |                        |
