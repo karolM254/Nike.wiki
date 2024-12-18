@@ -15,5 +15,5 @@
 | Kevin Andres Duarte Hurtado    | con este proyecto pude mejorar muchas habilidades al momento de codifcar, tambien el gran aprendizaje y nuevos conocimiento que adquiri                   |  Hubieron desacuerdos y mucha falta de compromiso                 |  El trabajo en equipo, la responsabilidad y la comunicacion                      |
 |Laura Catalina Rubio     |Con el proyecto nos pudimos acercar un poco a la realidad de un programador|Muchas cosas, el poco compromiso y conocimiento del equipo y la falta de comunicación en general   | Como grupo debemos mejorar la comunicación, la responsabilidad y el respeto           |
 | Gabriela López Castaño     | Los aprendizajes nuevos que me quedaron a lo largo del proyecto   | La falta de tiempo y comunicación  |La comunicación   |
-| Sebastián Montoya Cardona | Lo rápido que se puede aprender algo nuevo | La mala comunicación entre los equipos de trabajo | La completa honestidad en la comunicación entre personas y equipos                        |
+| Sebastián Montoya Cardona | Lo rápido que se puede aprender algo nuevo | La mala comunicación y el orden entre los equipos | La completa honestidad en la comunicación entre personas y equipos                        |
 |                     v   |                    |                   |                        |
